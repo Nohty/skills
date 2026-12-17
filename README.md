@@ -68,7 +68,7 @@ Install on machines/repos using GitHub (kept separate so GitLab setups stay clea
 
 ### Google Antigravity
 
-#### Option A: Install directly via `agy` CLI (no git clone required)
+Install directly via the `agy` CLI (no clone required):
 
 ```bash
 agy plugin install https://github.com/Nohty/skills/tree/main/plugins/core
@@ -76,19 +76,6 @@ agy plugin install https://github.com/Nohty/skills/tree/main/plugins/github
 ```
 
 Re-run those commands to update to the latest version (on Windows, if an in-place update hits a file lock, run `agy plugin uninstall <name>` first).
-
-#### Option B: Live-link a local clone via `~/.gemini/config/plugins.json` (auto-updates on `git pull`)
-
-```json
-{
-  "entries": [
-    {
-      "path": "/absolute/path/to/skills/plugins",
-      "include_only": ["core", "github"]
-    }
-  ]
-}
-```
 
 ## Validation
 
