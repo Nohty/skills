@@ -1,0 +1,17 @@
+{
+  "name": "github",
+  "version": "1.0.0",
+  "description": "GitHub pull request workflow skills shared across Claude Code and Antigravity.",
+  "author": {
+    "name": "Nohty",
+    "url": "https://github.com/Nohty"
+  },
+  "repository": "https://github.com/Nohty/skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "github",
+    "pull-request",
+    "git",
+    "workflow"
+  ]
+}

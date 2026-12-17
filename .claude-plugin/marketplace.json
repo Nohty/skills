@@ -9,12 +9,25 @@
     {
       "name": "core",
       "source": "./plugins/core",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "description": "Curated personal engineering and workflow skills shared across Claude Code and Antigravity.",
       "category": "development",
       "keywords": [
         "skills",
         "engineering",
+        "workflow"
+      ]
+    },
+    {
+      "name": "github",
+      "source": "./plugins/github",
+      "version": "1.0.0",
+      "description": "GitHub pull request workflow skills shared across Claude Code and Antigravity.",
+      "category": "development",
+      "keywords": [
+        "github",
+        "pull-request",
+        "git",
         "workflow"
       ]
     }
