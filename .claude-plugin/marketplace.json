@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nohty-skills",
+  "owner": {
+    "name": "Nohty"
+  },
+  "description": "Personal cross-platform skills marketplace for Claude Code and Antigravity.",
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "version": "0.1.0",
+      "description": "Curated personal engineering and workflow skills shared across Claude Code and Antigravity.",
+      "category": "development",
+      "keywords": [
+        "skills",
+        "engineering",
+        "workflow"
+      ]
+    }
+  ]
+}

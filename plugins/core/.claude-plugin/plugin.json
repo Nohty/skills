@@ -1,0 +1,15 @@
+{
+  "name": "core",
+  "version": "0.1.0",
+  "description": "Curated personal engineering and workflow skills shared across Claude Code and Antigravity.",
+  "author": {
+    "name": "Nohty",
+    "url": "https://github.com/Nohty"
+  },
+  "repository": "https://github.com/Nohty/skills",
+  "keywords": [
+    "skills",
+    "engineering",
+    "workflow"
+  ]
+}
