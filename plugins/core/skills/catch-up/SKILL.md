@@ -1,6 +1,6 @@
 ---
 name: catch-up
-description: Trigger this if the user says "catch up" or "catch me up".
+description: Trigger this ONLY if the user says "catch up" or "catch me up".
 ---
 
 # Catch Up

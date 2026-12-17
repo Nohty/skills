@@ -71,7 +71,7 @@ SOFTWARE.
 - **Source:** https://github.com/google/elephant-goldfish-model
 - **License:** Apache License, Version 2.0 (full text in [LICENSE](./LICENSE))
 - **Copyright:** Google LLC
-- **Modifications:** Skills in this repository adapted from the Elephant-Goldfish Model have been condensed, restructured for natural-language triggering, and tailored for cross-platform use in Claude Code and Google Antigravity. Individual adapted skills also note their upstream origin.
+- **Modifications:** Skills in this repository adapted from the Elephant-Goldfish Model have been condensed into a single slash-invoked workflow with explicit checkpoint gates and tailored for cross-platform use in Claude Code and Google Antigravity. Individual adapted skills also note their upstream origin.
 
 ---
 

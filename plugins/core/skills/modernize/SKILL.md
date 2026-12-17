@@ -19,7 +19,7 @@ Modernize the idea, not just the branch. A clean git rebase does not prove the c
 
 ## 1. Check Intent & Conceptual Drift
 
-1. Record the pre-rebase head SHA (`git rev-parse HEAD`) and fetch the latest base branch (`git fetch origin <base-branch>`).
+1. Fetch the latest base branch (`git fetch origin <base-branch>`), then record `<pre-rebase-head>` (`git rev-parse HEAD`) and `<pre-rebase-base>` (`git merge-base HEAD origin/<base-branch>`).
 2. Read this branch's commits and full diff (`git diff origin/<base-branch>...HEAD`).
 3. Inspect commits landed on `origin/<base-branch>` since divergence (`git log HEAD..origin/<base-branch> --oneline` and relevant diffs) for conceptual conflicts:
    - Was the problem already solved or replaced on base?
