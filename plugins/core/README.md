@@ -2,7 +2,7 @@
 
 Curated, git-host-agnostic engineering and workflow skills shared across **Claude Code** and **Google Antigravity**.
 
-## Skills (10)
+## Skills (11)
 
 | Skill | Invocation | Summary |
 | --- | --- | --- |
@@ -16,3 +16,4 @@ Curated, git-host-agnostic engineering and workflow skills shared across **Claud
 | `/unslop` | Slash-only | Concrete editing checklist to strip AI writing tells from docs, PRs/MRs, and prose. |
 | `/modernize` | Slash-only | Conceptual `git` rebase: checks base-branch drift before rebasing and verifying locally; never auto-pushes. |
 | `catch-up` | Phrase (*"catch up"* / *"catch me up"*) | Strictly read-only branch/PR/MR status check (`DROP` vs. `CONTINUE`) with a 15-second plain-English summary. |
+| `/security-audit` | Slash-only | Read-only defensive security audit with parallel domain hunter subagents and an independent verifier (diffs, paths, or full repos). |

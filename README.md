@@ -4,7 +4,7 @@ Personal, cross-platform agent skills marketplace compatible with both **Claude 
 
 ## Bundles
 
-### `plugins/core` — Universal Engineering & Workflow (10 skills)
+### `plugins/core` — Universal Engineering & Workflow (11 skills)
 
 Install everywhere (works identically across GitLab, GitHub, Claude Code, and Antigravity):
 
@@ -20,6 +20,7 @@ Install everywhere (works identically across GitLab, GitHub, Claude Code, and An
 | `/unslop` | Slash-only | Strips AI writing tells and filler from docs, PRs/MRs, and prose. |
 | `/modernize` | Slash-only | Conceptual `git` rebase checking base-branch drift locally (never auto-pushes). |
 | `catch-up` | Phrase (`"catch up"`) | Read-only `DROP` vs. `CONTINUE` branch check and 15-second plain-English summary. |
+| `/security-audit` | Slash-only | Read-only defensive security audit with parallel domain hunter subagents and an independent verifier. |
 
 ### `plugins/github` — GitHub PR Workflows (1 skill)
 
