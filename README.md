@@ -15,9 +15,9 @@ Install everywhere (works identically across GitLab, GitHub, Claude Code, and An
 | `/diagnose` | Slash-only | Red repro loop + hypothesis-driven root-cause investigation (never auto-fixes production code). |
 | `review-loop` | Keyword (`"review loop"`) | Fresh-eyes read-only subagent review loop (max 3 rounds) with pushback on nits and scope creep. |
 | `handoff` | Keyword (`"handoff"`) | Saves a redacted, timestamped session handoff doc to the OS temp directory. |
-| `explain` | Natural | Read-only architecture (`how`) + git/PR history (`why`) walkthroughs in plain English. |
+| `explain` | Natural | Read-only architecture (`how`) + git/PR/MR history (`why`) walkthroughs in plain English. |
 | `blast-radius` | Keyword (`"blast radius"`) | Downstream breakage audit beyond grep with real code proof (read-only). |
-| `/unslop` | Slash-only | Strips AI writing tells and filler from docs, PRs, and prose. |
+| `/unslop` | Slash-only | Strips AI writing tells and filler from docs, PRs/MRs, and prose. |
 | `/modernize` | Slash-only | Conceptual `git` rebase checking base-branch drift locally (never auto-pushes). |
 | `catch-up` | Phrase (`"catch up"`) | Read-only `DROP` vs. `CONTINUE` branch check and 15-second plain-English summary. |
 

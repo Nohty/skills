@@ -27,7 +27,7 @@ Check `git status --short` and keep unrelated dirty edits out of scope (stop and
 Send this brief to the fresh read-only reviewer subagent:
 
 ```text
-Review only. Do not edit files, commit, push, comment on PRs, or start subagents.
+Review only. Do not edit files, commit, push, comment on PRs/MRs, or start subagents.
 Repo: <absolute path>
 Base: <sha> (inspect via `git diff <base> [-- <paths>]` plus untracked files in `git status --short`)
 Intent: <1-2 sentences>
@@ -65,4 +65,4 @@ Send the fresh reviewer the original brief, what you fixed or pushed back on (wi
 - **Approved:** Zero open `blocker` or `should` findings on the current diff.
 - **Stuck or hit round 3:** Summarize both sides in 2–3 lines each and let the user decide. Hitting the 3-round cap is not approval.
 
-Never push during or after the loop unless explicitly asked. End with a tight summary: rounds run, diff size before/after, fixes applied, findings declined/pushed back on, and check results.
+Never commit or push during or after the loop unless explicitly asked. End with a tight summary: rounds run, diff size before/after, fixes applied, findings declined/pushed back on, and check results.
